@@ -19,7 +19,7 @@ const INITIAL_DATA = {
 };
 /**
  * PDF Document Reviewer Action App
- * 
+ *
  * Professional enterprise-grade interface for human-in-the-loop PDF document review.
  * Integrates with UiPath Action Center for task management and Storage Buckets for secure file access.
  */
@@ -39,6 +39,7 @@ export function ActionPage() {
   const [loadingPdf, setLoadingPdf] = useState(false);
   // Fetch PDF content when Action Center data is available
   const loadPdfDocument = useCallback(async () => {
+    // Only proceed if we have Action Center data AND all required parameters
     if (!hasActionCenterData || !formData.bucketId || !formData.folderId || !formData.path) {
       console.log('[PDF Viewer] Waiting for Action Center data or missing required parameters');
       return;
@@ -74,13 +75,15 @@ export function ActionPage() {
   // Load PDF when Action Center data becomes available
   useEffect(() => {
     loadPdfDocument();
-    // Cleanup function to revoke object URL
+  }, [loadPdfDocument]);
+  // Cleanup function to revoke object URL on unmount
+  useEffect(() => {
     return () => {
       if (pdfUrl) {
         URL.revokeObjectURL(pdfUrl);
       }
     };
-  }, [loadPdfDocument]);
+  }, [pdfUrl]);
   // Check if form is valid for submission
   const isFormValid = true; // Remarks are optional, so form is always valid
   // Handle remarks input change
