@@ -86,9 +86,9 @@ export default {
   		borderRadius: {
   			'4xl': '2rem',
   			'5xl': '2.5rem',
-  			lg: 'var(--radius)',
-  			md: 'calc(var(--radius) - 2px)',
-  			sm: 'calc(var(--radius) - 4px)'
+  			lg: '0.5rem',
+  			md: 'calc(0.5rem - 2px)',
+  			sm: 'calc(0.5rem - 4px)'
   		},
   		colors: {
   			background: 'hsl(var(--background))',
@@ -140,6 +140,67 @@ export default {
   				'accent-foreground': 'hsl(var(--sidebar-accent-foreground))',
   				border: 'hsl(var(--sidebar-border))',
   				ring: 'hsl(var(--sidebar-ring))'
+  			},
+  			// Enterprise color palette
+  			blue: {
+  				50: '#eff6ff',
+  				100: '#dbeafe',
+  				200: '#bfdbfe',
+  				300: '#93c5fd',
+  				400: '#60a5fa',
+  				500: '#3b82f6',
+  				600: '#2563eb',
+  				700: '#1d4ed8',
+  				800: '#1e40af',
+  				900: '#1e3a8a',
+  			},
+  			gray: {
+  				50: '#f9fafb',
+  				100: '#f3f4f6',
+  				200: '#e5e7eb',
+  				300: '#d1d5db',
+  				400: '#9ca3af',
+  				500: '#6b7280',
+  				600: '#4b5563',
+  				700: '#374151',
+  				800: '#1f2937',
+  				900: '#111827',
+  			},
+  			green: {
+  				50: '#f0fdf4',
+  				100: '#dcfce7',
+  				200: '#bbf7d0',
+  				300: '#86efac',
+  				400: '#4ade80',
+  				500: '#22c55e',
+  				600: '#16a34a',
+  				700: '#15803d',
+  				800: '#166534',
+  				900: '#14532d',
+  			},
+  			red: {
+  				50: '#fef2f2',
+  				100: '#fee2e2',
+  				200: '#fecaca',
+  				300: '#fca5a5',
+  				400: '#f87171',
+  				500: '#ef4444',
+  				600: '#dc2626',
+  				700: '#b91c1c',
+  				800: '#991b1b',
+  				900: '#7f1d1d',
+  			},
+  			yellow: {
+  				50: '#fefce8',
+  				100: '#fef3c7',
+  				200: '#fde68a',
+  				300: '#fcd34d',
+  				400: '#fbbf24',
+  				500: '#f59e0b',
+  				600: '#d97706',
+  				700: '#b45309',
+  				800: '#92400e',
+  				900: '#78350f',
   			}
   		},
   		boxShadow: {
@@ -230,11 +291,6 @@ export default {
   			float: 'float 3s ease-in-out infinite',
   			'accordion-down': 'accordion-down 0.2s ease-out',
   			'accordion-up': 'accordion-up 0.2s ease-out'
-  		},
-  		backgroundImage: {
-  			'gradient-rainbow': 'linear-gradient(135deg, #667eea 0%, #764ba2 25%, #f093fb 50%, #f5576c 75%, #4facfe 100%)',
-  			'gradient-primary': 'linear-gradient(135deg, #667eea, #764ba2)',
-  			'gradient-mesh': 'radial-gradient(at 40% 20%, hsla(28,100%,74%,1) 0px, transparent 50%), radial-gradient(at 80% 0%, hsla(189,100%,56%,1) 0px, transparent 50%), radial-gradient(at 0% 50%, hsla(355,100%,93%,1) 0px, transparent 50%), radial-gradient(at 80% 50%, hsla(340,100%,76%,1) 0px, transparent 50%), radial-gradient(at 0% 100%, hsla(22,100%,77%,1) 0px, transparent 50%), radial-gradient(at 80% 100%, hsla(242,100%,70%,1) 0px, transparent 50%), radial-gradient(at 0% 0%, hsla(343,100%,76%,1) 0px, transparent 50%)'
   		}
   	}
   },
